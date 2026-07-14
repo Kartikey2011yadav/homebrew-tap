@@ -2,27 +2,27 @@ class Fpm < Formula
   desc "Fast Package Manager for Python"
   homepage "https://github.com/Kartikey2011yadav/fpm"
   license "MIT"
-  version "0.2.1"
+  version "0.3.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/Kartikey2011yadav/fpm/releases/download/v0.2.1/fpm-0.2.1-darwin-amd64.tar.gz"
-      sha256 "3eaf368a7a7c568d51d54af69ff6d7bde59af9e832c984450260ff10cd3ab2e7"
+      url "https://github.com/Kartikey2011yadav/fpm/releases/download/v0.3.0/fpm-0.3.0-darwin-amd64.tar.gz"
+      sha256 "182eeddb1d91abb7f03984522be934ecf1014c337689883d1ff03b57421b0267"
     end
     on_arm do
-      url "https://github.com/Kartikey2011yadav/fpm/releases/download/v0.2.1/fpm-0.2.1-darwin-arm64.tar.gz"
-      sha256 "2234b94ce1a4ee8ab05971285df5813970528a7a3cfbb4e281256350beaade8a"
+      url "https://github.com/Kartikey2011yadav/fpm/releases/download/v0.3.0/fpm-0.3.0-darwin-arm64.tar.gz"
+      sha256 "7bd140b3814ac3bced1e82074d365f9dded50c8cae5acf6e0a8419ff70112a07"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Kartikey2011yadav/fpm/releases/download/v0.2.1/fpm-0.2.1-linux-amd64.tar.gz"
-      sha256 "b186400b837acf16be5665f933cb5b4535c4530e88d9aade5b08b743391f0d36"
+      url "https://github.com/Kartikey2011yadav/fpm/releases/download/v0.3.0/fpm-0.3.0-linux-amd64.tar.gz"
+      sha256 "da4ad8920fb3cdd169d7298726f5aab6ef8b77a4846dc9f23d83ce6d5104ee73"
     end
     on_arm do
-      url "https://github.com/Kartikey2011yadav/fpm/releases/download/v0.2.1/fpm-0.2.1-linux-arm64.tar.gz"
-      sha256 "1295fd1b93ae617bc35a8464c0fb6b55b076f51d5177f5cd422b82b4009fce5a"
+      url "https://github.com/Kartikey2011yadav/fpm/releases/download/v0.3.0/fpm-0.3.0-linux-arm64.tar.gz"
+      sha256 "3c965955d824019761e43dd79bba2c81cd193fd1e9034bd74763e1a014c6881b"
     end
   end
 
